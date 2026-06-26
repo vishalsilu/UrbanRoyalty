@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import adminApi from '../config/api';
+import adminApi from '../config/authApi';
 import { Link } from 'react-router-dom';
 
 const Models = () => {

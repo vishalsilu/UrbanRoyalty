@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import adminApi from '../config/api';
+import adminApi from '../config/authApi';
 import toast from 'react-hot-toast';
 
 // 1. Define schema fields per template so the UI knows what inputs to generate dynamically

@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import adminApi from '../config/api';
+import adminApi from '../config/authApi';
 import toast from 'react-hot-toast';
 import { useNavigate } from 'react-router-dom';
 

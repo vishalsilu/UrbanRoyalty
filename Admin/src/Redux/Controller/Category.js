@@ -1,5 +1,5 @@
 import {createAsyncThunk} from '@reduxjs/toolkit';
-import api from "../../config/api";
+import api from "../../config/authApi";
 
 export const getcategories = createAsyncThunk('categories/getSingle', async (userData, thunkAPI) => {
     try {

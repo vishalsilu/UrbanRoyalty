@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import Topbar from "../components/layout/Topbar";
-import adminApi from "../config/api";
+import adminApi from "../config/authApi";
 
 const statusOptions = ["Placed", "Packed", "Shipped", "Delivered", "Cancelled"];
 

@@ -1,7 +1,7 @@
 import { useNavigate, useParams } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { useSelector } from 'react-redux';
-import adminApi from "../config/api";
+import adminApi from "../config/authApi";
 import html2canvas from 'html2canvas/dist/html2canvas.esm.js';
 import { jsPDF } from 'jspdf';
 

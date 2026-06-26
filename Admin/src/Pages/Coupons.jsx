@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import Topbar from '../components/layout/Topbar';
-import adminApi from '../config/api';
+import adminApi from '../config/authApi';
 
 const defaultCoupon = {
   code: '',

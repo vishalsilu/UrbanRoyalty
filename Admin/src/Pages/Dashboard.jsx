@@ -4,7 +4,7 @@ import StatCard from "../components/dashboard/StatCard";
 import RevenueChart from "../components/dashboard/RevenueChart";
 import InventoryPanel from "../components/dashboard/InventoryPanel";
 import OrdersTable from "../components/dashboard/OrdersTable";
-import adminApi from '../config/api';
+import adminApi from '../config/authApi';
 
 const Dashboard = () => {
   const [analytics, setAnalytics] = useState(null);
@@ -15,7 +15,7 @@ const Dashboard = () => {
     const load = async () => {
       setLoading(true);
       try {
-        const resp = await adminApi.get('analytics');
+        const resp = await adminApi.get('admin/analytics');
         if (mounted && resp?.data?.success) {
           setAnalytics(resp.data.data || {});
         }

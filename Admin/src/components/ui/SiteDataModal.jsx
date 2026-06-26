@@ -1,6 +1,6 @@
 ﻿import React, { useEffect, useState } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
-import api from '../../config/api';
+import api from '../../config/authApi';
 import { fetchSiteData, updateSiteData } from '../../Redux/thunks/siteDataThunks';
 import SiteDataSection from './SiteDataSection';
 import SiteDataRepeater from './SiteDataRepeater';
